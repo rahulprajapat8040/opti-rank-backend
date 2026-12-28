@@ -25,7 +25,7 @@ export class AuthController {
   }
 
   @HttpCode(HttpStatus.OK)
-  @Post()
+  @Post('login')
   login(@Body() dto: LoginDTO, @Res({ passthrough: true }) res: Response) {
     return this.authService.login(dto, res);
   }

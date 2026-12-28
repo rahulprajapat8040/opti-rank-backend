@@ -5,5 +5,6 @@ export const MODEL_NAME = {
   ORGANIZATION_MEMBER: 'OrganizationMember',
   PROJECT: 'Project',
   WEBSITE: 'Website',
-  WebsiteVerification: 'WebsiteVerification ',
+  WebsiteVerification: 'WebsiteVerification',
+  Audit: 'Audit',
 };
