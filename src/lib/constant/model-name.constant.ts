@@ -6,5 +6,9 @@ export const MODEL_NAME = {
   PROJECT: 'Project',
   WEBSITE: 'Website',
   WebsiteVerification: 'WebsiteVerification',
+  CrawlSession: 'CrawlSession',
   Audit: 'Audit',
+  CrawledPage: 'CrawledPage',
+  SeoIssue: 'SeoIssue',
+  AuditSummary: 'AuditSummary',
 };

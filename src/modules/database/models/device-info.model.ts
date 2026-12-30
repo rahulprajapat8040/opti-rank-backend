@@ -9,7 +9,7 @@ import {
   PrimaryKey,
   Table,
 } from 'sequelize-typescript';
-import { User } from './user.mdoel';
+import { User } from './user.model';
 import { MODEL_NAME } from '@/lib/constant/model-name.constant';
 import { DeviceType } from '@/lib/constant/enum';
 

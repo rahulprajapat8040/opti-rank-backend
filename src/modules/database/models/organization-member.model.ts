@@ -10,7 +10,7 @@ import {
   Table,
 } from 'sequelize-typescript';
 import { Organization } from './organization.model';
-import { User } from './user.mdoel';
+import { User } from './user.model';
 import { MemberRole } from '@/lib/constant/enum';
 
 @Table({

@@ -5,6 +5,7 @@ export const RESPONSE_MESSAGE = {
   INVALID_CREDENTIAL: 'Invalid credential. Try again!',
   ACCOUNT_INACTIVE:
     'Your account is inactive. Contact an administrator for access.',
+  ACCOUNT_NOT_FOUND: "We're not able to find any account please contact admin",
   LOGGED_IN: 'Logged in successfully',
   LOGGED_OUT: 'Logout successfully',
   ACCOUNT_CREATED: 'Account created successfully',

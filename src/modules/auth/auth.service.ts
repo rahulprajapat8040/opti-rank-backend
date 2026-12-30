@@ -15,6 +15,7 @@ import * as argon2 from 'argon2';
 import { Sequelize } from 'sequelize-typescript';
 import { Response } from 'express';
 import { AuthType } from '@/lib/constant/enum';
+import { IAuthUser } from '@/lib/interfaces/common.interace';
 
 @Injectable()
 export class AuthService {
@@ -184,6 +185,20 @@ export class AuthService {
       accessToken,
       refreshToken,
     });
+  }
+
+  async getMe(user: IAuthUser) {
+    const res = await this.findByEmail(user.email);
+
+    if (!res) {
+      throw new NotFoundException(RESPONSE_MESSAGE.ACCOUNT_NOT_FOUND);
+    }
+    return responseSender(
+      RESPONSE_MESSAGE.DATA_FETCHED,
+      HttpStatus.OK,
+      true,
+      res,
+    );
   }
 
   private async findByEmail(email: string) {

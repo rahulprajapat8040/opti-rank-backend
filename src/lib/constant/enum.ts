@@ -64,3 +64,36 @@ export enum AuditType {
   PERFORMANCE = 'PERFORMANCE',
   CONTENT = 'CONTENT',
 }
+
+export enum CrawlStatus {
+  PENDING = 'PENDING',
+  QUEUED = 'QUEUED',
+  RUNNING = 'RUNNING',
+  COMPLETED = 'COMPLETED',
+  FAILED = 'FAILED',
+  CANCELLED = 'CANCELLED',
+}
+
+export enum SeoCategory {
+  TECHNICAL = 'TECHNICAL',
+  ON_PAGE = 'ON_PAGE',
+  PERFORMANCE = 'PERFORMANCE',
+  CONTENT = 'CONTENT',
+  SECURITY = 'SECURITY',
+  STRUCTURED_DATA = 'STRUCTURED_DATA',
+  INTERNAL_LINKING = 'INTERNAL_LINKING',
+}
+
+export enum SeoSeverity {
+  CRITICAL = 'CRITICAL',
+  HIGH = 'HIGH',
+  MEDIUM = 'MEDIUM',
+  LOW = 'LOW',
+  INFO = 'INFO',
+}
+
+export enum SeoIssueStatus {
+  OPEN = 'OPEN',
+  FIXED = 'FIXED',
+  IGNORED = 'IGNORED',
+}
